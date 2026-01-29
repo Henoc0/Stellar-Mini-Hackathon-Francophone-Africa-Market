@@ -1,0 +1,4 @@
+project_id = "jfcgndtvsyvwuhdofexl"
+
+[functions.stellar-certify]
+verify_jwt = false
